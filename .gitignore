@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+audit_log.jsonl
+agents/agent_*.json
+!agents/.gitkeep
