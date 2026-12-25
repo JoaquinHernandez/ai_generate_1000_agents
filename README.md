@@ -1,7 +1,10 @@
-# generate_1000_agents
+
 # AI Agent 1000 Swarm
 
 A security-hardened, vendor-agnostic **1,000 AI Agent** framework built in Python (`asyncio` + `httpx` + `pydantic`). Supports **OpenAI, Anthropic, Gemini, and local Ollama** with zero hardcoded secrets, strict schema validation, tool allowlisting, and Human-in-the-Loop (HITL) approval gates for external actions like sending emails.
+
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/aee46694-d905-4748-ae55-5f92ce95679a" />
+
 
 ## Features
 - **1,000 Unique Agents:** `generate_1000_agents.py` creates 1,000 specialized agent profiles (`agents/agent_0001.json` to `agent_1000.json`) across 10 operational departments and 100 distinct roles/tasks each.
